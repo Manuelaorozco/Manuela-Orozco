@@ -1,12 +1,13 @@
 #9-D Manuela Orozco 
 #5 sept 2025
 #Excercise 1
-age = 14
-name = "Manuela"
-lastname= "Orozco"
-counter= 0
-counter += 1
-print (counter)
-text= "hello"
-text1= "My name is Manuela"
-print (text, text1)
+age= 14
+name= "Manuela"
+last_names= "Orozco Franco"
+counter = 0
+counter1 = 0+1
+print("The new value for the counter is:", counter)
+greeting= "hello "
+name2="my name is Manuela"
+message=greeting+name2
+print(message)
