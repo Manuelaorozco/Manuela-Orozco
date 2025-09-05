@@ -1,0 +1,12 @@
+#9-D Manuela Orozco 
+#5 sept 2025
+#Excercise 1
+age = 14
+name = "Manuela"
+lastname= "Orozco"
+counter= 0
+counter += 1
+print (counter)
+text= "hello"
+text1= "My name is Manuela"
+print (text, text1)
